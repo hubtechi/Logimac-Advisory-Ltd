@@ -971,6 +971,61 @@ footer {
     font-weight: bold;
     flex-shrink: 0;
 }
+
+    
+/* =========================================
+   SERVICE CARD CORNER IMAGES
+========================================= */
+
+.hero-service-card {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* Decorative background stays behind card content */
+.hero-service-card::after {
+    z-index: -1;
+}
+
+/* Small service image in the top-right corner */
+.hero-service-image {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 42%;
+    max-width: 135px;
+    height: 88px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 40px 12px 12px 12px;
+    z-index: 1;
+    transition: transform 0.4s ease;
+}
+
+/* Subtle image animation on hover */
+.hero-service-card:hover .hero-service-image {
+    transform: scale(1.05);
+}
+
+/* Keep card content above decorative elements */
+.hero-service-icon,
+.hero-service-card h2,
+.hero-service-card p {
+    position: relative;
+    z-index: 2;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+    .hero-service-image {
+        width: 38%;
+        height: 85px;
+        right: 15px;
+        top: 15px;
+    }
+}
+
     
 </style>
 </head>
@@ -1048,6 +1103,19 @@ footer {
 
         <article class="hero-service-card" tabindex="0" role="link" data-service-target="business-advisory">
 
+<article class="hero-service-card" tabindex="0" role="link" data-service-target="business-advisory">
+
+    <img
+        src="images/business-advisory.jpg"
+        alt="Business consultant advising a client"
+        class="hero-service-image"
+        loading="lazy"
+    >
+
+    <div class="hero-service-icon">
+        <i class="fa-solid fa-chart-line"></i>
+    </div>
+
             <div class="hero-service-icon">
                 <i class="fa-solid fa-chart-line"></i>
             </div>
@@ -1070,6 +1138,19 @@ footer {
         <!-- LEGAL ADVISORY -->
 
         <article class="hero-service-card" tabindex="0" role="link" data-service-target="legal-advisory">
+
+<article class="hero-service-card" tabindex="0" role="link" data-service-target="legal-advisory">
+
+    <img
+        src="images/legal-advisory.jpg"
+        alt="Legal professional reviewing documents"
+        class="hero-service-image"
+        loading="lazy"
+    >
+
+    <div class="hero-service-icon">
+        <i class="fa-solid fa-scale-balanced"></i>
+    </div>
 
             <div class="hero-service-icon">
                 <i class="fa-solid fa-scale-balanced"></i>
@@ -1094,6 +1175,19 @@ footer {
 
         <article class="hero-service-card" tabindex="0" role="link" data-service-target="travel-consultancy">
 
+<article class="hero-service-card" tabindex="0" role="link" data-service-target="travel-consultancy">
+
+    <img
+        src="images/travel-consultancy.jpg"
+        alt="Traveller preparing for a journey"
+        class="hero-service-image"
+        loading="lazy"
+    >
+
+    <div class="hero-service-icon">
+        <i class="fa-solid fa-plane-departure"></i>
+    </div>
+
             <div class="hero-service-icon">
                 <i class="fa-solid fa-plane-departure"></i>
             </div>
@@ -1116,6 +1210,19 @@ footer {
         <!-- CUSTOMER EXPERIENCE -->
 
         <article class="hero-service-card" tabindex="0" role="link" data-service-target="customer-experience">
+
+<article class="hero-service-card" tabindex="0" role="link" data-service-target="customer-experience">
+
+    <img
+        src="images/customer-experience.jpg"
+        alt="Customer service representative assisting a customer"
+        class="hero-service-image"
+        loading="lazy"
+    >
+
+    <div class="hero-service-icon">
+        <i class="fa-solid fa-headset"></i>
+    </div>
 
             <div class="hero-service-icon">
                 <i class="fa-solid fa-headset"></i>
