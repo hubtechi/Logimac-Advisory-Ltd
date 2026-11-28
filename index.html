@@ -983,48 +983,47 @@ footer {
     isolation: isolate;
 }
 
-/* Decorative background stays behind card content */
 .hero-service-card::after {
-    z-index: -1;
+    z-index: 0;
+    pointer-events: none;
 }
 
-/* Small service image in the top-right corner */
 .hero-service-image {
     position: absolute;
     top: 15px;
     right: 15px;
-    width: 42%;
-    max-width: 135px;
+    width: 125px;
     height: 88px;
+    display: block;
     object-fit: cover;
     object-position: center;
-    border-radius: 40px 12px 12px 12px;
+    border-radius: 38px 12px 12px 12px;
     z-index: 1;
-    transition: transform 0.4s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,.10);
+    transition: transform .35s ease;
 }
 
-/* Subtle image animation on hover */
 .hero-service-card:hover .hero-service-image {
-    transform: scale(1.05);
+    transform: scale(1.04);
 }
 
-/* Keep card content above decorative elements */
 .hero-service-icon,
 .hero-service-card h2,
-.hero-service-card p {
+.hero-service-card p,
+.hero-service-link {
     position: relative;
     z-index: 2;
 }
 
-/* Mobile adjustments */
 @media (max-width: 600px) {
     .hero-service-image {
-        width: 38%;
-        height: 85px;
-        right: 15px;
+        width: 112px;
+        height: 80px;
         top: 15px;
+        right: 15px;
     }
 }
+
 
     
 </style>
@@ -1100,143 +1099,95 @@ footer {
     <div class="service-hero-grid">
 
         <!-- BUSINESS ADVISORY -->
-
-
-<article class="hero-service-card" tabindex="0" role="link" data-service-target="business-advisory">
-
-    <img
-        src="images/business-advisory.jpg"
-        alt="Business consultant advising a client"
-        class="hero-service-image"
-        loading="lazy"
-    >
-
-    <div class="hero-service-icon">
-        <i class="fa-solid fa-chart-line"></i>
-    </div>
-
+        <article class="hero-service-card" tabindex="0" role="link" data-service-target="business-advisory">
+            <img
+                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=500&h=350&fit=crop"
+                alt="Business professionals discussing a strategy"
+                class="hero-service-image"
+                loading="lazy"
+            >
             <div class="hero-service-icon">
                 <i class="fa-solid fa-chart-line"></i>
             </div>
-
             <h2>Business Advisory</h2>
-
             <p>
                 Strategic guidance and professional support
                 to help you make informed business decisions
                 and grow with confidence.
             </p>
-
             <a href="#business-advisory" class="hero-service-link">
                 Explore Business Advisory
                 <i class="fa-solid fa-arrow-right"></i>
             </a>
-
         </article>
 
         <!-- LEGAL ADVISORY -->
-
-
-<article class="hero-service-card" tabindex="0" role="link" data-service-target="legal-advisory">
-
-    <img
-        src="images/legal-advisory.jpg"
-        alt="Legal professional reviewing documents"
-        class="hero-service-image"
-        loading="lazy"
-    >
-
-    <div class="hero-service-icon">
-        <i class="fa-solid fa-scale-balanced"></i>
-    </div>
-
+        <article class="hero-service-card" tabindex="0" role="link" data-service-target="legal-advisory">
+            <img
+                src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=500&h=350&fit=crop"
+                alt="Legal professional working with legal documents"
+                class="hero-service-image"
+                loading="lazy"
+            >
             <div class="hero-service-icon">
                 <i class="fa-solid fa-scale-balanced"></i>
             </div>
-
             <h2>Legal Advisory</h2>
-
             <p>
                 Professional guidance on legal matters,
                 documentation and compliance to help you
                 navigate important decisions.
             </p>
-
             <a href="#legal-advisory" class="hero-service-link">
                 Explore Legal Advisory
                 <i class="fa-solid fa-arrow-right"></i>
             </a>
-
         </article>
 
         <!-- TRAVEL CONSULTANCY -->
-
-
-<article class="hero-service-card" tabindex="0" role="link" data-service-target="travel-consultancy">
-
-    <img
-        src="images/travel-consultancy.jpg"
-        alt="Traveller preparing for a journey"
-        class="hero-service-image"
-        loading="lazy"
-    >
-
-    <div class="hero-service-icon">
-        <i class="fa-solid fa-plane-departure"></i>
-    </div>
-
+        <article class="hero-service-card" tabindex="0" role="link" data-service-target="travel-consultancy">
+            <img
+                src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=500&h=350&fit=crop"
+                alt="Travel luggage and travel planning essentials"
+                class="hero-service-image"
+                loading="lazy"
+            >
             <div class="hero-service-icon">
                 <i class="fa-solid fa-plane-departure"></i>
             </div>
-
             <h2>Travel Consultancy</h2>
-
             <p>
                 Travel planning and consultancy support
                 to make your travel arrangements simpler,
                 organised and convenient.
             </p>
-
             <a href="#travel-consultancy" class="hero-service-link">
                 Explore Travel
                 <i class="fa-solid fa-arrow-right"></i>
             </a>
-
         </article>
 
         <!-- CUSTOMER EXPERIENCE -->
-
-
-<article class="hero-service-card" tabindex="0" role="link" data-service-target="customer-experience">
-
-    <img
-        src="images/customer-experience.jpg"
-        alt="Customer service representative assisting a customer"
-        class="hero-service-image"
-        loading="lazy"
-    >
-
-    <div class="hero-service-icon">
-        <i class="fa-solid fa-headset"></i>
-    </div>
-
+        <article class="hero-service-card" tabindex="0" role="link" data-service-target="customer-experience">
+            <img
+                src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=500&h=350&fit=crop"
+                alt="Customer experience team collaborating in an office"
+                class="hero-service-image"
+                loading="lazy"
+            >
             <div class="hero-service-icon">
                 <i class="fa-solid fa-headset"></i>
             </div>
-
-            <h2>Customer Experience Training & Management</h2>
-
+            <h2>Customer Experience Training &amp; Management</h2>
             <p>
                 Improving customer interactions, service delivery,
                 team performance and customer satisfaction
                 through training and management support.
             </p>
-
             <a href="#customer-experience" class="hero-service-link">
                 Explore CX Services
                 <i class="fa-solid fa-arrow-right"></i>
             </a>
-
         </article>
 
     </div>
