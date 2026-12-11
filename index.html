@@ -1742,5 +1742,451 @@ document.getElementById('contactForm').addEventListener('submit', function(e) {
 
 </script>
 
+<!-- LOGIMAC FLOATING INQUIRY SYSTEM -->
+
+<style>
+/* Floating inquiry button */
+#logimac-inquiry {
+  position: fixed;
+  right: 22px;
+  bottom: 25px;
+  z-index: 9999;
+  font-family: Arial, sans-serif;
+}
+
+#logimac-inquiry * {
+  box-sizing: border-box;
+}
+
+.inquiry-toggle {
+  background: #641C38;
+  color: #fff;
+  border: 1px solid #C5A15B;
+  border-radius: 30px;
+  padding: 14px 21px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0 5px 20px rgba(0,0,0,.2);
+  transition: .3s;
+}
+
+.inquiry-toggle:hover {
+  background: #451127;
+  transform: translateY(-3px);
+}
+
+.inquiry-toggle .gold-icon {
+  color: #E2C17C;
+  font-size: 19px;
+}
+
+.inquiry-panel {
+  display: none;
+  position: absolute;
+  right: 0;
+  bottom: 65px;
+  width: 310px;
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 8px 35px rgba(0,0,0,.2);
+  border-top: 4px solid #C5A15B;
+}
+
+.inquiry-panel.active {
+  display: block;
+  animation: inquiryAppear .25s ease;
+}
+
+@keyframes inquiryAppear {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.inquiry-heading {
+  color: #641C38;
+  font-size: 19px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.inquiry-description {
+  color: #666;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 17px;
+}
+
+.inquiry-option {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 10px;
+  border: 1px solid #eee;
+  border-radius: 9px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  cursor: pointer;
+  transition: .2s;
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.inquiry-option:hover {
+  background: #f9f5f6;
+  border-color: #C5A15B;
+}
+
+.inquiry-option strong {
+  display: block;
+  color: #641C38;
+  margin-bottom: 3px;
+}
+
+.inquiry-option small {
+  display: block;
+  color: #777;
+  font-size: 11px;
+}
+
+.inquiry-icon {
+  font-size: 23px;
+  min-width: 27px;
+}
+
+.whatsapp-color {
+  color: #25D366;
+}
+
+.phone-color {
+  color: #641C38;
+}
+
+.email-color {
+  color: #B08A45;
+}
+
+/* Inquiry form */
+#logimac-form {
+  display: none;
+}
+
+#logimac-form.active {
+  display: block;
+}
+
+.inquiry-back {
+  background: none;
+  border: none;
+  color: #641C38;
+  cursor: pointer;
+  font-size: 13px;
+  margin-bottom: 12px;
+  padding: 0;
+}
+
+#logimac-form input,
+#logimac-form select,
+#logimac-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 11px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  background: #fff;
+  color: #333;
+}
+
+#logimac-form input:focus,
+#logimac-form select:focus,
+#logimac-form textarea:focus {
+  border-color: #641C38;
+}
+
+#logimac-form textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.inquiry-submit {
+  width: 100%;
+  background: #641C38;
+  color: #fff;
+  border: none;
+  padding: 13px;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.inquiry-submit:hover {
+  background: #451127;
+}
+
+.inquiry-close {
+  float: right;
+  border: none;
+  background: none;
+  font-size: 22px;
+  color: #777;
+  cursor: pointer;
+}
+
+/* Mobile adjustments */
+@media(max-width:480px) {
+  #logimac-inquiry {
+    right: 14px;
+    bottom: 17px;
+  }
+
+  .inquiry-panel {
+    width: min(310px, calc(100vw - 28px));
+    right: 0;
+    bottom: 62px;
+  }
+
+  .inquiry-toggle {
+    padding: 13px 17px;
+  }
+}
+</style>
+
+<div id="logimac-inquiry">
+
+  <!-- Floating Button -->
+  <button class="inquiry-toggle"
+          id="inquiryToggle"
+          aria-expanded="false"
+          aria-controls="inquiryPanel">
+    <span class="gold-icon">✦</span>
+    Make an Inquiry
+    <span id="inquiryArrow">⌃</span>
+  </button>
+
+  <!-- Inquiry Menu -->
+  <div class="inquiry-panel" id="inquiryPanel">
+
+    <button class="inquiry-close" id="inquiryClose"
+            aria-label="Close inquiry menu">×</button>
+
+    <div id="inquiry-options">
+
+      <div class="inquiry-heading">
+        How can we help you?
+      </div>
+
+      <div class="inquiry-description">
+        Get in touch with our team to discuss your needs
+        and explore how we can assist you.
+      </div>
+
+      <a href="#" class="inquiry-option"
+         id="inquiryWhatsapp">
+        <span class="inquiry-icon whatsapp-color">◉</span>
+        <span>
+          <strong>WhatsApp Us</strong>
+          <small>Chat directly with our team</small>
+        </span>
+      </a>
+
+      <a href="#" class="inquiry-option"
+         id="inquiryCall">
+        <span class="inquiry-icon phone-color">☎</span>
+        <span>
+          <strong>Call Us</strong>
+          <small>Speak directly with our team</small>
+        </span>
+      </a>
+
+      <button class="inquiry-option" id="openInquiryForm">
+        <span class="inquiry-icon email-color">✉</span>
+        <span>
+          <strong>Send an Inquiry</strong>
+          <small>Submit your inquiry online</small>
+        </span>
+      </button>
+
+    </div>
+
+    <!-- Inquiry Form -->
+    <div id="logimac-form">
+
+      <button class="inquiry-back" id="backToOptions">
+        ← Back to contact options
+      </button>
+
+      <div class="inquiry-heading">
+        Send an Inquiry
+      </div>
+
+      <div class="inquiry-description">
+        Tell us what you need. Our team will be happy
+        to hear from you.
+      </div>
+
+      <form id="logimacInquiryForm">
+
+        <input type="text" id="inquiryName"
+               placeholder="Your Full Name" required>
+
+        <input type="email" id="inquiryEmail"
+               placeholder="Your Email Address" required>
+
+        <select id="inquiryService" required>
+          <option value="">Select a Service</option>
+          <option>Business Advisory</option>
+          <option>Legal Advisory</option>
+          <option>Travel Consultancy</option>
+          <option>Customer Experience Training & Management</option>
+          <option>General Inquiry</option>
+        </select>
+
+        <textarea id="inquiryMessage"
+                  placeholder="How can we assist you?"
+                  required></textarea>
+
+        <button type="submit" class="inquiry-submit">
+          Submit Inquiry →
+        </button>
+
+      </form>
+    </div>
+
+  </div>
+</div>
+
+<script>
+    
+/* ==================================
+   LOGIMAC CONTACT DETAILS
+   UPDATE THESE DETAILS LATER
+================================== */
+
+const LOGIMAC = {
+  whatsapp: "256781519693",
+  phone: "+256700000000",
+  email: "info@example.com"
+};
+
+/* Floating menu controls */
+
+const toggle = document.getElementById("inquiryToggle");
+const panel = document.getElementById("inquiryPanel");
+const arrow = document.getElementById("inquiryArrow");
+
+const options = document.getElementById("inquiry-options");
+const formSection = document.getElementById("logimac-form");
+
+function openPanel() {
+  panel.classList.add("active");
+  toggle.setAttribute("aria-expanded", "true");
+  arrow.textContent = "⌄";
+}
+
+function closePanel() {
+  panel.classList.remove("active");
+  toggle.setAttribute("aria-expanded", "false");
+  arrow.textContent = "⌃";
+}
+
+toggle.addEventListener("click", () => {
+  if (panel.classList.contains("active")) {
+    closePanel();
+  } else {
+    openPanel();
+  }
+});
+
+document.getElementById("inquiryClose")
+.addEventListener("click", closePanel);
+
+/* WhatsApp contact */
+
+document.getElementById("inquiryWhatsapp")
+.addEventListener("click", function(e) {
+  e.preventDefault();
+
+  const service = document.getElementById("inquiryService").value;
+
+  const message = service
+    ? `Hello Logimac Advisory, I would like to inquire about ${service}.`
+    : "Hello Logimac Advisory, I would like to make an inquiry about your services.";
+
+  window.open(
+    "https://wa.me/" + LOGIMAC.whatsapp +
+    "?text=" + encodeURIComponent(message),
+    "_blank"
+  );
+});
+
+/* Direct phone call */
+
+document.getElementById("inquiryCall")
+.href = "tel:" + LOGIMAC.phone;
+
+/* Show inquiry form */
+
+document.getElementById("openInquiryForm")
+.addEventListener("click", () => {
+  options.style.display = "none";
+  formSection.classList.add("active");
+});
+
+/* Return to contact options */
+
+document.getElementById("backToOptions")
+.addEventListener("click", () => {
+  formSection.classList.remove("active");
+  options.style.display = "block";
+});
+
+/* Email inquiry submission */
+
+document.getElementById("logimacInquiryForm")
+.addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("inquiryName").value;
+  const email = document.getElementById("inquiryEmail").value;
+  const service = document.getElementById("inquiryService").value;
+  const message = document.getElementById("inquiryMessage").value;
+
+  const subject = encodeURIComponent(
+    "Website Inquiry - " + service
+  );
+
+  const body = encodeURIComponent(
+    "New inquiry from Logimac website\n\n" +
+    "Name: " + name + "\n" +
+    "Email: " + email + "\n" +
+    "Service: " + service + "\n\n" +
+    "Message:\n" + message
+  );
+
+  window.location.href =
+    "mailto:" + LOGIMAC.email +
+    "?subject=" + subject +
+    "&body=" + body;
+});
+</script>
+
+<!-- END LOGIMAC FLOATING INQUIRY SYSTEM -->
+
 </body>
 </html>
