@@ -6,30 +6,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Business Advisory | Logimac Advisory</title>
-
-<meta name="description" content="Strategic business guidance, planning, performance and sustainable growth from Logimac Advisory.">
+<meta name="description" content="Practical business solutions, strategic guidance, business planning and sustainable growth from Logimac Advisory.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
 <style>
 
-/* =====================================
+/* =================================
    GLOBAL SETTINGS
-===================================== */
+================================= */
 
 :root {
-    --burgundy: #750c25;
-    --dark-burgundy: #4b0718;
-    --gold: #c99a43;
-    --cream: #faf7f4;
-    --dark: #252329;
-    --muted: #77737a;
-    --white: #ffffff;
+    --burgundy: #790d29;
+    --dark-burgundy: #480817;
+    --gold: #d9a441;
+    --cream: #fbf3e9;
+    --dark: #26151c;
+    --muted: #777078;
+    --white: #fff;
 }
 
 * {
@@ -40,7 +38,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 100px;
+    scroll-padding-top: 90px;
 }
 
 body {
@@ -55,41 +53,55 @@ a {
     color: inherit;
 }
 
+img {
+    display: block;
+    max-width: 100%;
+}
+
 .container {
-    width: min(1160px, 90%);
+    width: min(1200px, 94%);
     margin: auto;
 }
 
-/* =====================================
+.section-label {
+    color: var(--gold);
+    font-size: 14px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+}
+
+/* =================================
    HEADER
-===================================== */
+================================= */
 
 .site-header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background: rgba(255,255,255,.98);
-    box-shadow: 0 3px 18px rgba(0,0,0,.07);
+    background: white;
+    border-bottom: 3px solid var(--gold);
+    box-shadow: 0 3px 15px rgba(0,0,0,.06);
 }
 
 .nav {
-    min-height: 85px;
+    min-height: 75px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
+    gap: 25px;
 }
 
 .brand img {
-    height: 65px;
-    max-width: 210px;
+    height: 62px;
+    width: 190px;
     object-fit: contain;
 }
 
 .navlinks {
     display: flex;
     align-items: center;
-    gap: 25px;
+    gap: 27px;
 }
 
 .navlinks a {
@@ -106,10 +118,9 @@ a {
     background: var(--burgundy);
     color: white;
     padding: 12px 20px;
-    border-radius: 5px;
+    border-radius: 8px;
     font-size: 12px;
     font-weight: 800;
-    transition: .3s;
     white-space: nowrap;
 }
 
@@ -118,21 +129,21 @@ a {
 }
 
 .nav-cta i {
-    margin-left: 7px;
+    margin-left: 8px;
 }
 
 .menu {
     display: none;
-    border: 0;
+    border: none;
     background: none;
     color: var(--burgundy);
     font-size: 25px;
     cursor: pointer;
 }
 
-/* =====================================
-   HERO SECTION
-===================================== */
+/* =================================
+   HERO
+================================= */
 
 .hero {
     background: var(--dark-burgundy);
@@ -142,303 +153,244 @@ a {
 
 .hero-grid {
     display: grid;
-    grid-template-columns: .95fr 1.05fr;
-    min-height: 420px;
-    align-items: stretch;
+    grid-template-columns: .88fr 1.12fr;
+    min-height: 390px;
 }
 
 .hero-copy {
-    padding: 55px 30px 55px 0;
+    padding: 45px 20px 45px 0;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    position: relative;
-    z-index: 2;
 }
 
-.eyebrow {
-    color: var(--gold);
-    font-size: 12px;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    margin-bottom: 18px;
+.hero-copy .section-label {
+    margin-bottom: 15px;
 }
 
 .hero-copy h1 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(37px, 4.5vw, 57px);
+    font-size: clamp(37px, 4.5vw, 54px);
     line-height: 1.12;
-    margin-bottom: 20px;
+    margin-bottom: 17px;
 }
 
 .hero-copy h1 span {
+    display: block;
     color: var(--gold);
     font-style: italic;
 }
 
 .hero-copy p {
-    color: #f0dce1;
+    color: #f5e8eb;
     font-size: 15px;
-    max-width: 470px;
-    line-height: 1.8;
+    max-width: 420px;
+    margin-bottom: 23px;
+}
+
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--gold);
+    color: #30120b;
+    padding: 13px 20px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 800;
+    width: fit-content;
+    transition: .3s;
+}
+
+.hero-button:hover {
+    background: white;
+    transform: translateY(-3px);
 }
 
 .hero-photo {
     width: 100%;
     height: 100%;
-    min-height: 420px;
+    min-height: 390px;
     object-fit: cover;
     object-position: center;
 }
 
-/* =====================================
-   GENERAL SECTIONS
-===================================== */
-
-.section {
-    padding: 75px 0;
-}
-
-.section-title {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(29px, 3.5vw, 40px);
-    line-height: 1.2;
-    color: var(--dark-burgundy);
-    margin-bottom: 20px;
-}
-
-.section-heading {
-    text-align: center;
-    max-width: 720px;
-    margin: 0 auto 45px;
-}
-
-.section-heading p {
-    color: var(--muted);
-    font-size: 14px;
-}
-
-/* =====================================
+/* =================================
    INTRODUCTION
-===================================== */
+================================= */
+
+.intro-section {
+    padding: 65px 0 35px;
+}
 
 .intro-grid {
     display: grid;
-    grid-template-columns: .85fr 1.15fr;
+    grid-template-columns: 1fr 1.05fr;
+    gap: 45px;
     align-items: center;
-    gap: 55px;
 }
 
-.intro-panel {
-    background: var(--dark-burgundy);
-    color: white;
-    padding: 45px 35px;
-    border-left: 7px solid var(--gold);
-    border-radius: 8px;
+.intro-image {
+    height: 270px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 22px;
+    border-left: 8px solid var(--gold);
+    border-bottom: 5px solid var(--gold);
 }
 
-.intro-panel h2 {
+.intro-copy .section-label {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.intro-copy h2 {
     font-family: 'Playfair Display', serif;
-    font-size: 31px;
-    margin-bottom: 18px;
+    font-size: clamp(29px, 3.5vw, 40px);
+    line-height: 1.2;
+    margin-bottom: 17px;
+    color: var(--dark);
 }
 
-.intro-panel p {
-    color: #f0dce1;
-    font-size: 14px;
+.intro-copy h2 span {
+    color: var(--burgundy);
+    font-style: italic;
 }
 
 .intro-copy p {
     color: var(--muted);
     font-size: 14px;
-    margin-bottom: 15px;
+    line-height: 1.8;
 }
 
-/* =====================================
-   BUSINESS ADVISORY PRIORITIES
-===================================== */
+/* =================================
+   BUSINESS SOLUTIONS
+================================= */
 
-.alt {
-    background: var(--cream);
-}
-
-.feature-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-}
-
-.feature-card {
+.solutions-section {
+    padding: 25px 0 45px;
     background: white;
-    border: 1px solid #eee5e4;
-    padding: 32px 25px;
-    border-radius: 9px;
-    transition: .3s;
-    position: relative;
-    overflow: hidden;
-}
-
-.feature-card::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 4px;
-    background: var(--gold);
-}
-
-.feature-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 15px 30px rgba(75,7,24,.10);
-}
-
-.feature-card .icon {
-    width: 58px;
-    height: 58px;
-    display: grid;
-    place-items: center;
-    border-radius: 9px;
-    background: #f8edf0;
-    color: var(--burgundy);
-    font-size: 24px;
-    margin-bottom: 20px;
-}
-
-.feature-card h3 {
-    font-family: 'Playfair Display', serif;
-    font-size: 21px;
-    margin-bottom: 12px;
-    color: var(--dark-burgundy);
-}
-
-.feature-card p {
-    color: var(--muted);
-    font-size: 13px;
-}
-
-/* =====================================
-   BUSINESS SOLUTIONS GALLERY
-===================================== */
-
-.solutions-gallery {
-    background: white;
-    padding: 85px 0;
 }
 
 .solutions-heading {
     text-align: center;
-    max-width: 750px;
-    margin: 0 auto 40px;
+    margin-bottom: 28px;
 }
 
-.solutions-heading .eyebrow {
-    color: var(--gold);
+.heading-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 3px;
+}
+
+.heading-label::before,
+.heading-label::after {
+    content: "";
+    width: 65px;
+    height: 2px;
+    background: var(--gold);
 }
 
 .solutions-heading h2 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(30px, 4vw, 43px);
+    font-size: clamp(28px, 3.5vw, 39px);
     color: var(--dark-burgundy);
-    margin-bottom: 8px;
+    line-height: 1.2;
 }
 
 .solutions-heading p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
     color: var(--muted);
-    font-size: 14px;
+    font-size: 16px;
 }
 
 .solutions-grid {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 12px;
-    align-items: stretch;
 }
 
 .solution-card {
-    background: white;
-    border-radius: 9px;
     overflow: hidden;
-    box-shadow: 0 7px 24px rgba(75,7,24,.09);
+    border-radius: 10px;
+    background: var(--burgundy);
+    box-shadow: 0 5px 15px rgba(0,0,0,.10);
     transition: .3s;
-    border: 1px solid #eee5e4;
 }
 
 .solution-card:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 15px 30px rgba(75,7,24,.15);
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(75,7,24,.18);
 }
 
-.solution-photo {
-    height: 185px;
-    background-image: url('business-advisory-scenes.png');
-    background-repeat: no-repeat;
-    background-size: 200% 200%;
-    background-position: 0 0;
+.solution-card img {
+    width: 100%;
+    height: 195px;
+    object-fit: cover;
+    transition: .4s;
 }
 
-.solution-photo.scene-two {
-    background-position: 100% 0;
-
-.solution-photo {
-    height: 185px;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+.solution-card:hover img {
+    transform: scale(1.04);
 }
 
-.scene-one {
-    background-image: url('business-strategy.jpg');
+.solution-content {
+    min-height: 60px;
+    padding: 10px 8px;
+    background: var(--burgundy);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
 }
 
-.scene-two {
-    background-image: url('business-planning.jpg');
+.solution-content i {
+    font-size: 21px;
+    flex-shrink: 0;
 }
 
-.scene-three {
-    background-image: url('business-consultation.jpg');
+.solution-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    line-height: 1.2;
 }
 
-.scene-four {
-    background-image: url('business-performance.jpg');
-}
-
-.scene-five {
-    background-image: url('business-growth.jpg');
-}
-
-
-/* =====================================
+/* =================================
    WHY CHOOSE LOGIMAC
-===================================== */
+================================= */
 
 .why-section {
     background: var(--cream);
-    padding: 65px 0;
+    padding: 40px 0;
+    overflow: hidden;
 }
 
-.why-panel {
+.why-grid {
     display: grid;
-    grid-template-columns: .9fr 1.1fr;
+    grid-template-columns: .85fr 1.15fr .65fr;
     align-items: center;
-    gap: 45px;
+    gap: 35px;
 }
 
 .why-heading {
     border-right: 2px solid var(--gold);
-    padding: 15px 35px 15px 0;
+    padding: 10px 30px 10px 0;
 }
 
-.why-heading .eyebrow {
-    color: var(--gold);
+.why-heading .section-label {
+    display: block;
+    margin-bottom: 8px;
 }
 
 .why-heading h2 {
     font-family: 'Playfair Display', serif;
-    color: var(--dark-burgundy);
-    font-size: clamp(32px, 4vw, 43px);
-    line-height: 1.2;
+    font-size: clamp(30px, 3.5vw, 41px);
+    line-height: 1.15;
 }
 
 .why-heading h2 span {
@@ -449,37 +401,73 @@ a {
 .why-list {
     list-style: none;
     display: grid;
-    gap: 13px;
+    gap: 9px;
 }
 
 .why-list li {
     display: flex;
     align-items: center;
     gap: 13px;
-    font-size: 15px;
-    font-weight: 600;
-    color: var(--dark);
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
 }
 
 .why-list i {
-    color: var(--burgundy);
-    font-size: 19px;
+    width: 21px;
+    height: 21px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--burgundy);
+    color: white;
+    font-size: 11px;
+    flex-shrink: 0;
 }
 
-/* =====================================
-   BOTTOM CALL TO ACTION
-===================================== */
+.growth-graphic {
+    height: 145px;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 12px;
+    padding-bottom: 5px;
+}
+
+.growth-graphic .bar {
+    width: 25%;
+    background: rgba(217,164,65,.22);
+    border-radius: 3px 3px 0 0;
+}
+
+.growth-graphic .bar:nth-child(1) { height: 25%; }
+.growth-graphic .bar:nth-child(2) { height: 45%; }
+.growth-graphic .bar:nth-child(3) { height: 65%; }
+.growth-graphic .bar:nth-child(4) { height: 90%; }
+
+.growth-arrow {
+    position: absolute;
+    top: -8px;
+    right: 2px;
+    color: rgba(217,164,65,.65);
+    font-size: 105px;
+    transform: rotate(-10deg);
+}
+
+/* =================================
+   CONSULTATION CTA
+================================= */
 
 .cta-section {
-    padding: 0 0 45px;
+    padding: 0 0 15px;
     background: var(--cream);
 }
 
 .cta {
     background: linear-gradient(110deg, var(--burgundy), var(--dark-burgundy));
+    border-radius: 13px;
     color: white;
-    padding: 30px 35px;
-    border-radius: 12px;
+    padding: 22px 35px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -494,60 +482,98 @@ a {
 
 .cta-icon {
     color: var(--gold);
-    font-size: 48px;
+    font-size: 54px;
+}
+
+.cta-divider {
+    height: 65px;
+    width: 2px;
+    background: var(--gold);
 }
 
 .cta h2 {
     font-family: 'Playfair Display', serif;
-    font-size: 27px;
-    margin-bottom: 5px;
+    font-size: clamp(22px, 3vw, 29px);
+    line-height: 1.2;
 }
 
 .cta p {
     color: #f0dce1;
-    font-size: 13px;
+    font-size: 14px;
 }
 
-/* =====================================
+.cta-button {
+    background: var(--gold);
+    color: #2b100b;
+    padding: 13px 22px;
+    border-radius: 8px;
+    font-weight: 800;
+    font-size: 13px;
+    white-space: nowrap;
+    transition: .3s;
+}
+
+.cta-button:hover {
+    background: white;
+}
+
+.cta-button i {
+    margin-left: 8px;
+}
+
+/* =================================
    FOOTER
-===================================== */
+================================= */
 
 footer {
-    background: #21141a;
+    background: linear-gradient(120deg, #350710, #23070e);
     color: white;
-    padding: 55px 0 20px;
+    padding: 45px 0 15px;
 }
 
 .footer-grid {
     display: grid;
-    grid-template-columns: 1.5fr 1fr 1fr;
-    gap: 40px;
-    margin-bottom: 40px;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 35px;
+    margin-bottom: 30px;
 }
 
-.footer-brand {
+.footer-brand img {
+    width: 205px;
+    height: 85px;
+    object-fit: contain;
+    object-position: left center;
+    filter: brightness(0) invert(1);
+}
+
+.footer-tagline {
     font-family: 'Playfair Display', serif;
-    font-size: 26px;
-    font-weight: 800;
+    font-size: 14px;
+    font-style: italic;
+    line-height: 1.5;
+    color: #e7d3d8;
 }
 
-.footer-grid p {
-    color: #cdbdc2;
-    font-size: 13px;
-    margin-top: 15px;
+.footer-column {
+    border-left: 1px solid rgba(255,255,255,.15);
+    padding-left: 30px;
 }
 
-.footer-grid h4 {
-    color: var(--gold);
-    margin-bottom: 18px;
-    font-size: 15px;
+.footer-column h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    margin-bottom: 12px;
 }
 
 .footer-links {
     display: grid;
-    gap: 10px;
-    color: #e2d6da;
+    gap: 4px;
+}
+
+.footer-links a {
+    color: #e7dce0;
     font-size: 13px;
+    transition: .3s;
 }
 
 .footer-links a:hover {
@@ -555,70 +581,67 @@ footer {
 }
 
 .footer-bottom {
-    border-top: 1px solid #50313b;
-    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,.2);
+    padding-top: 15px;
     text-align: center;
-    color: #bbaab0;
     font-size: 12px;
+    color: #e3d2d6;
 }
 
-/* =====================================
-   FLOATING INQUIRY BUTTON
-===================================== */
+.footer-bottom span {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+/* =================================
+   FLOATING INQUIRY
+================================= */
 
 .inquiry-wrapper {
     position: fixed;
-    right: 25px;
-    bottom: 25px;
+    right: 20px;
+    bottom: 20px;
     z-index: 2000;
 }
 
 .inquiry-button {
-    border: none;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 9px;
+    border: 1px solid rgba(255,255,255,.4);
     background: var(--burgundy);
     color: white;
-    padding: 13px 21px;
+    padding: 12px 19px;
     border-radius: 35px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    cursor: pointer;
     font-family: inherit;
     font-size: 13px;
     font-weight: 800;
     box-shadow: 0 5px 20px rgba(0,0,0,.25);
-    transition: .3s;
-}
-
-.inquiry-button:hover {
-    background: var(--dark-burgundy);
-    transform: translateY(-3px);
 }
 
 .inquiry-button i {
-    color: var(--gold);
-    font-size: 17px;
+    font-size: 19px;
 }
 
 .inquiry-menu {
+    display: none;
     position: absolute;
-    bottom: 65px;
+    bottom: 62px;
     right: 0;
-    width: 210px;
+    width: 205px;
     background: white;
     padding: 10px;
     border-radius: 10px;
-    box-shadow: 0 8px 30px rgba(0,0,0,.18);
-    display: none;
+    box-shadow: 0 8px 30px rgba(0,0,0,.2);
 }
 
 .inquiry-menu.show {
     display: block;
-    animation: inquiryAppear .2s ease;
+    animation: appear .2s ease;
 }
 
-@keyframes inquiryAppear {
+@keyframes appear {
     from {
         opacity: 0;
         transform: translateY(10px);
@@ -633,45 +656,43 @@ footer {
     display: flex;
     align-items: center;
     gap: 12px;
-    padding: 13px 12px;
+    padding: 12px;
     font-size: 13px;
     font-weight: 700;
     border-radius: 6px;
-    transition: .3s;
 }
 
 .inquiry-menu a:hover {
     background: var(--cream);
-    color: var(--burgundy);
 }
 
-.inquiry-menu a i {
-    font-size: 19px;
+.inquiry-menu i {
     color: var(--burgundy);
+    font-size: 19px;
 }
 
 .inquiry-menu .whatsapp-link i {
     color: #25a65a;
 }
 
-/* =====================================
+/* =================================
    BACK TO TOP
-===================================== */
+================================= */
 
 .back-top {
     position: fixed;
     right: 25px;
-    bottom: 100px;
+    bottom: 85px;
     width: 48px;
     height: 48px;
-    border-radius: 50%;
     background: var(--burgundy);
     color: white;
     display: grid;
     place-items: center;
-    font-size: 19px;
-    box-shadow: 0 5px 20px rgba(0,0,0,.2);
+    border-radius: 50%;
+    font-size: 21px;
     z-index: 1500;
+    box-shadow: 0 4px 15px rgba(0,0,0,.2);
     transition: .3s;
 }
 
@@ -680,56 +701,41 @@ footer {
     transform: translateY(-4px);
 }
 
-/* =====================================
-   RESPONSIVE TABLET
-===================================== */
+/* =================================
+   TABLET
+================================= */
 
 @media(max-width:1000px) {
 
+    .navlinks { gap: 15px; }
+
+    .navlinks a { font-size: 12px; }
+
     .solutions-grid {
         grid-template-columns: repeat(3, 1fr);
-        gap: 18px;
     }
 
-    .solution-photo {
-        height: 200px;
-    }
+    .solution-card img { height: 210px; }
 
-    .hero-grid {
+    .why-grid {
         grid-template-columns: 1fr 1fr;
     }
 
-    .hero-copy h1 {
-        font-size: 43px;
-    }
+    .growth-graphic { display: none; }
 
-    .intro-grid {
-        gap: 30px;
-    }
 }
 
-/* =====================================
+/* =================================
    MOBILE NAVIGATION
-===================================== */
+================================= */
 
-@media(max-width:850px) {
+@media(max-width:800px) {
 
-    .navlinks {
-        display: none;
-        position: absolute;
-        top: 85px;
-        left: 0;
-        width: 100%;
-        background: white;
-        padding: 25px 5%;
-        flex-direction: column;
-        align-items: flex-start;
-        box-shadow: 0 10px 20px rgba(0,0,0,.1);
-        gap: 18px;
-    }
+    .nav { min-height: 75px; }
 
-    .navlinks.open {
-        display: flex;
+    .brand img {
+        height: 55px;
+        width: 170px;
     }
 
     .menu {
@@ -737,180 +743,166 @@ footer {
         margin-left: auto;
     }
 
-    .nav-cta {
+    .navlinks {
         display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 25px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+        box-shadow: 0 10px 20px rgba(0,0,0,.1);
     }
 
-    .hero-grid {
-        grid-template-columns: 1fr;
-    }
+    .navlinks.open { display: flex; }
 
-    .hero-copy {
-        padding: 55px 0;
-    }
+    .nav-cta { display: none; }
+
+    .hero-grid { grid-template-columns: 1fr; }
+
+    .hero-copy { padding: 45px 0; }
 
     .hero-photo {
-        min-height: 330px;
+        min-height: 300px;
         max-height: 400px;
     }
 
-    .intro-grid {
-        grid-template-columns: 1fr;
+    .intro-grid { gap: 30px; }
+
+    .cta { align-items: flex-start; }
+
+}
+
+/* =================================
+   MOBILE LAYOUT
+================================= */
+
+@media(max-width:600px) {
+
+    .container { width: 90%; }
+
+    .hero-copy h1 { font-size: 40px; }
+
+    .hero-copy p { font-size: 14px; }
+
+    .hero-photo {
+        min-height: 250px;
+        max-height: 300px;
     }
 
-    .why-panel {
+    .intro-section { padding: 45px 0 25px; }
+
+    .intro-grid {
         grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .intro-image { height: 240px; }
+
+    .intro-copy h2 { font-size: 31px; }
+
+    .solutions-section { padding: 30px 0 40px; }
+
+    .solutions-heading h2 { font-size: 29px; }
+
+    .solutions-heading p { font-size: 14px; }
+
+    .solutions-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .solution-card img { height: 155px; }
+
+    .solution-content {
+        min-height: 65px;
+        gap: 7px;
+        padding: 9px 5px;
+    }
+
+    .solution-content h3 { font-size: 12px; }
+
+    .solution-content i { font-size: 17px; }
+
+    .why-section { padding: 40px 0; }
+
+    .why-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
     }
 
     .why-heading {
         border-right: none;
         border-bottom: 2px solid var(--gold);
-        padding: 0 0 25px;
+        padding: 0 0 20px;
     }
+
+    .why-heading h2 { font-size: 36px; }
+
+    .why-list li { font-size: 15px; }
+
+    .cta-section { padding-bottom: 15px; }
 
     .cta {
-        align-items: flex-start;
-    }
-}
-
-/* =====================================
-   MOBILE LAYOUT
-===================================== */
-
-@media(max-width:600px) {
-
-    .container {
-        width: 90%;
+        flex-direction: column;
+        padding: 25px 20px;
+        gap: 20px;
     }
 
-    .nav {
-        min-height: 75px;
+    .cta-content { gap: 13px; }
+
+    .cta-icon { font-size: 35px; }
+
+    .cta-divider { height: 65px; }
+
+    .cta h2 { font-size: 22px; }
+
+    .cta p { font-size: 12px; }
+
+    .cta-button {
+        width: 100%;
+        text-align: center;
     }
 
-    .brand img {
-        height: 55px;
-        max-width: 165px;
-    }
-
-    .navlinks {
-        top: 75px;
-    }
-
-    .hero-copy {
-        padding: 45px 0;
-    }
-
-    .hero-copy h1 {
-        font-size: 39px;
-    }
-
-    .hero-photo {
-        min-height: 270px;
-    }
-
-    .section {
-        padding: 60px 0;
-    }
-
-    .intro-panel {
-        padding: 32px 25px;
-    }
-
-    .feature-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .solutions-gallery {
-        padding: 65px 0;
-    }
-
-    .solutions-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 13px;
-    }
-
-    .solution-photo {
-        height: 155px;
-    }
-
-    .solution-content {
-        padding: 15px 12px;
-    }
-
-    .solution-content h3 {
-        font-size: 15px;
-    }
-
-    .solution-content p {
-        font-size: 11px;
-    }
-
-    .why-section {
-        padding: 55px 0;
-    }
-
-    .why-heading h2 {
-        font-size: 35px;
-    }
-
-    .why-list li {
-        font-size: 13px;
-    }
-
-    .cta-section {
-        padding-bottom: 35px;
-    }
-
-    .cta {
-        padding: 28px 22px;
-    }
-
-    .cta-content {
-        gap: 15px;
-    }
-
-    .cta-icon {
-        font-size: 35px;
-    }
-
-    .cta h2 {
-        font-size: 22px;
-    }
+    footer { padding-top: 35px; }
 
     .footer-grid {
         grid-template-columns: 1fr;
-        gap: 30px;
+        gap: 25px;
     }
+
+    .footer-column {
+        border-left: none;
+        border-top: 1px solid rgba(255,255,255,.15);
+        padding: 20px 0 0;
+    }
+
+    .footer-brand img { width: 185px; }
+
+    .footer-bottom { line-height: 1.8; }
 
     .inquiry-wrapper {
-        right: 16px;
-        bottom: 20px;
-    }
-
-    .inquiry-button {
-        padding: 12px 18px;
+        right: 14px;
+        bottom: 17px;
     }
 
     .back-top {
         right: 20px;
-        bottom: 85px;
-        width: 44px;
-        height: 44px;
+        bottom: 82px;
+        width: 43px;
+        height: 43px;
     }
 
-    .inquiry-menu {
-        bottom: 62px;
-    }
 }
 
 @media(max-width:360px) {
-    .solutions-grid {
-        grid-template-columns: 1fr;
-    }
 
-    .solution-photo {
-        height: 220px;
-    }
+    .solutions-grid { grid-template-columns: 1fr; }
+
+    .solution-card img { height: 220px; }
+
 }
 
 </style>
@@ -918,23 +910,23 @@ footer {
 
 <body id="top">
 
-<!-- =====================================
+<!-- =================================
      HEADER
-===================================== -->
+================================= -->
 
 <header class="site-header">
 
 <div class="container nav">
 
-    <a class="brand" href="index.html#home">
-        <img src="logimac-logo.jpg" alt="Logimac Advisory Logo">
+    <a href="index.html#home" class="brand">
+        <img src="images/logimac-logo.jpg" alt="Logimac Advisory">
     </a>
 
     <button class="menu"
+            id="menuButton"
             onclick="toggleNavigation()"
             aria-label="Toggle navigation"
-            aria-expanded="false"
-            id="menuButton">
+            aria-expanded="false">
 
         <i class="fa-solid fa-bars"></i>
 
@@ -943,32 +935,27 @@ footer {
     <nav class="navlinks" id="navlinks">
 
         <a href="index.html#home">Home</a>
-
         <a href="index.html#about">About Us</a>
-
         <a href="index.html#services">Our Services</a>
-
         <a href="index.html#why">Why Choose Us</a>
-
         <a href="index.html#contact">Contact</a>
 
     </nav>
 
-    <a class="nav-cta" href="index.html#contact">
+    <a href="index.html#contact" class="nav-cta">
         Get Consultation
         <i class="fa-solid fa-arrow-right"></i>
     </a>
 
 </div>
-
 </header>
 
 
 <main>
 
-<!-- =====================================
+<!-- =================================
      HERO
-===================================== -->
+================================= -->
 
 <section class="hero">
 
@@ -976,8 +963,8 @@ footer {
 
     <div class="hero-copy">
 
-        <div class="eyebrow">
-            Logimac Advisory · Business Advisory
+        <div class="section-label">
+            LOGIMAC ADVISORY · BUSINESS ADVISORY
         </div>
 
         <h1>
@@ -991,47 +978,49 @@ footer {
             problem, not imagination.
         </p>
 
+        <a href="index.html#contact" class="hero-button">
+            Enquire About Business Advisory
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
     </div>
 
+    <!-- HERO IMAGE -->
     <img
+        src="images/business-advisory-hero.png"
+        alt="Business professionals discussing business strategy"
         class="hero-photo"
-        src="business-advisory-hero.png"
-        alt="Black African business professionals discussing business strategy"
     >
 
 </div>
-
 </section>
 
 
-<!-- =====================================
+<!-- =================================
      INTRODUCTION
-===================================== -->
+================================= -->
 
-<section class="section">
+<section class="intro-section">
 
 <div class="container intro-grid">
 
-    <div class="intro-panel">
-
-        <h2>Insight. Strategy. Growth.</h2>
-
-        <p>
-            Practical guidance and strategic insight
-            to support informed business decisions,
-            sustainable growth and improved performance.
-        </p>
-
-    </div>
+    <!-- INTRODUCTION IMAGE -->
+    <img
+        src="images/business-consultation.jpg"
+        alt="Logimac business advisory professional"
+        class="intro-image"
+        loading="lazy"
+    >
 
     <div class="intro-copy">
 
-        <div class="eyebrow">
-            Our Business Advisory Focus
-        </div>
+        <span class="section-label">
+            OUR BUSINESS ADVISORY FOCUS
+        </span>
 
-        <h2 class="section-title">
-            Guidance that keeps your business moving forward.
+        <h2>
+            Guidance that keeps
+            <span>your business moving forward.</span>
         </h2>
 
         <p>
@@ -1041,495 +1030,48 @@ footer {
             and work towards sustainable growth.
         </p>
 
-        <p>
-            Our focus is on practical solutions shaped
-            around real business challenges and
-            performance goals.
-        </p>
-
     </div>
 
 </div>
-
 </section>
 
 
-<!-- =====================================
-     BUSINESS ADVISORY PRIORITIES
-===================================== -->
+<!-- =================================
+     BUSINESS SOLUTIONS
+================================= -->
 
-<section class="section alt">
-
-<div class="container">
-
-    <div class="section-heading">
-
-        <div class="eyebrow">What We Focus On</div>
-
-        <h2 class="section-title">
-            Business Advisory Priorities
-        </h2>
-
-        <p>
-            Our advisory focus is centred on the priorities
-            stated in the Logimac service profile.
-        </p>
-
-    </div>
-
-    <div class="feature-grid">
-
-        <article class="feature-card">
-
-            <div class="icon">
-                <i class="fa-solid fa-compass"></i>
-            </div>
-
-            <h3>Strategic Guidance</h3>
-
-            <p>
-                Guidance to help businesses consider
-                direction, priorities and informed decisions.
-            </p>
-
-        </article>
-
-
-        <article class="feature-card">
-
-            <div class="icon">
-                <i class="fa-solid fa-chart-line"></i>
-            </div>
-
-            <h3>Sustainable Growth</h3>
-
-            <p>
-                Support focused on building a foundation
-       
-                Support focused on building a foundation
-                for sustainable business growth.
-            </p>
-
-        </article>
-
-        <article class="feature-card">
-
-            <div class="icon">
-                <i class="fa-solid fa-arrow-trend-up"></i>
-            </div>
-
-            <h3>Business Performance</h3>
-
-            <p>
-                Professional support focused on
-                improving business performance,
-                efficiency and progress.
-            </p>
-
-        </article>
-
-    </div>
-
-</div>
-
-</section>
-
-
-<!-- =====================================
-     BUSINESS SOLUTIONS GALLERY
-===================================== -->
-
-<section class="solutions-gallery">
+<section class="solutions-section">
 
 <div class="container">
 
     <div class="solutions-heading">
 
-        <div class="eyebrow">Business In Action</div>
+        <div class="heading-label section-label">
+            WHAT WE DO
+        </div>
 
-        <h2>Practical Solutions for Real Business Challenges</h2>
+        <h2>Business Solutions in Action</h2>
 
         <p>
-            Explore the different areas of business
-            planning, leadership, collaboration and
-            strategic decision-making.
+            Practical guidance. Informed decisions. Sustainable growth.
         </p>
 
     </div>
 
     <div class="solutions-grid">
 
+        <!-- IMAGE 1: BUSINESS CONSULTING -->
         <article class="solution-card">
-            <div class="solution-photo scene-one"
-                 role="img"
-                 aria-label="Business professionals discussing strategy"></div>
+
+            <img
+                src="images/business-consultation.jpg"
+                alt="Business consulting discussion"
+                loading="lazy"
+            >
 
             <div class="solution-content">
-                <h3><i class="fa-solid fa-users"></i> Business Strategy</h3>
-                <p>
-                    Developing practical strategies
-                    and identifying opportunities
-                    for business growth.
-                </p>
-            </div>
-        </article>
-
-
-        <article class="solution-card">
-            <div class="solution-photo scene-two"
-                 role="img"
-                 aria-label="Business planning and financial discussion"></div>
-
-            <div class="solution-content">
-                <h3><i class="fa-solid fa-chart-pie"></i> Business Planning</h3>
-                <p>
-                    Supporting informed planning,
-                    resource allocation and
-                    business decisions.
-                </p>
-            </div>
-        </article>
-
-
-        <article class="solution-card">
-            <div class="solution-photo scene-three"
-                 role="img"
-                 aria-label="African business leaders in a meeting"></div>
-
-            <div class="solution-content">
-                <h3><i class="fa-solid fa-handshake"></i> Leadership & Collaboration</h3>
-                <p>
-                    Encouraging effective leadership,
-                    teamwork and professional
-                    collaboration.
-                </p>
-            </div>
-        </article>
-
-
-        <article class="solution-card">
-            <div class="solution-photo scene-four"
-                 role="img"
-                 aria-label="Business professionals reviewing documents"></div>
-
-            <div class="solution-content">
-                <h3><i class="fa-solid fa-file-lines"></i> Business Assessment</h3>
-                <p>
-                    Examining business needs,
-                    challenges and areas that
-                    require improvement.
-                </p>
-            </div>
-        </article>
-
-
-        <article class="solution-card">
-            <div class="solution-photo scene-five"
-                 role="img"
-                 aria-label="African business professionals discussing growth"></div>
-
-            <div class="solution-content">
-                <h3><i class="fa-solid fa-arrow-trend-up"></i> Growth Opportunities</h3>
-                <p>
-                    Identifying opportunities and
-                    supporting sustainable
-                    business development.
-                </p>
-            </div>
-        </article>
-
-    </div>
-
-</div>
-
-</section>
-
-
-<!-- =====================================
-     WHY CHOOSE LOGIMAC
-===================================== -->
-
-<section class="why-section">
-
-<div class="container why-panel">
-
-    <div class="why-heading">
-
-        <div class="eyebrow">Why Logimac Advisory</div>
-
-        <h2>
-            Professional Insight.
-            <span>Practical Results.</span>
-        </h2>
-
-    </div>
-
-    <ul class="why-list">
-
-        <li>
-            <i class="fa-solid fa-circle-check"></i>
-            Professional and experienced team
-        </li>
-
-        <li>
-            <i class="fa-solid fa-circle-check"></i>
-            Tailored business solutions
-        </li>
-
-        <li>
-            <i class="fa-solid fa-circle-check"></i>
-            Measurable results
-        </li>
-
-        <li>
-            <i class="fa-solid fa-circle-check"></i>
-            Customer-focused approach
-        </li>
-
-    </ul>
-
-</div>
-
-</section>
-
-
-</main>
-
-
-<!-- =====================================
-     FOOTER
-===================================== -->
-
-<footer>
-
-<div class="container">
-
-    <div class="footer-grid">
-
-        <div>
-
-            <div class="footer-brand">
-                LOGIMAC ADVISORY
+                <i class="fa-solid fa-users"></i>
+                <h3>Business<br>Consulting</h3>
             </div>
 
-            <p>
-                Practical Solutions. Professional Excellence.
-                <br>
-                Insight. Strategy. Growth.
-            </p>
-
-        </div>
-
-
-        <div>
-
-            <h4>Quick Links</h4>
-
-            <div class="footer-links">
-
-                <a href="index.html#home">Home</a>
-
-                <a href="index.html#about">About Us</a>
-
-                <a href="index.html#services">Our Services</a>
-
-                <a href="index.html#why">Why Choose Us</a>
-
-            </div>
-
-        </div>
-
-
-        <div>
-
-            <h4>Our Services</h4>
-
-            <div class="footer-links">
-
-                <a href="business-advisory.html">
-                    Business Advisory
-                </a>
-
-                <a href="legal-advisory.html">
-                    Legal Advisory
-                </a>
-
-                <a href="travel-consultancy.html">
-                    Travel Consultancy
-                </a>
-
-                <a href="customer-experience.html">
-                    Customer Experience
-                </a>
-
-            </div>
-
-        </div>
-
-    </div>
-
-
-    <div class="footer-bottom">
-
-        © 2026 Logimac Advisory. All Rights Reserved.
-        · Each day brings us closer to you.
-
-    </div>
-
-</div>
-
-</footer>
-
-
-<!-- =====================================
-     BACK TO TOP
-===================================== -->
-
-<a class="back-top" href="#top" aria-label="Back to top">
-
-    <i class="fa-solid fa-arrow-up"></i>
-
-</a>
-
-
-<!-- =====================================
-     FLOATING INQUIRY BUTTON
-===================================== -->
-
-<div class="inquiry-wrapper">
-
-    <div class="inquiry-menu" id="inquiryMenu">
-
-        <a href="https://wa.me/YOUR_PHONE_NUMBER"
-           target="_blank"
-           rel="noopener"
-           class="whatsapp-link">
-
-            <i class="fa-brands fa-whatsapp"></i>
-            WhatsApp Us
-
-        </a>
-
-        <a href="tel:+YOUR_PHONE_NUMBER">
-
-            <i class="fa-solid fa-phone"></i>
-            Call Us
-
-        </a>
-
-    </div>
-
-
-    <button class="inquiry-button"
-            onclick="toggleInquiry()"
-            aria-expanded="false"
-            aria-controls="inquiryMenu"
-            id="inquiryButton">
-
-        <i class="fa-solid fa-comments"></i>
-
-        Make an Inquiry
-
-        <i class="fa-solid fa-chevron-up"></i>
-
-    </button>
-
-</div>
-
-
-<!-- =====================================
-     JAVASCRIPT
-===================================== -->
-
-<script>
-
-// MOBILE NAVIGATION
-
-function toggleNavigation() {
-
-    const nav = document.getElementById("navlinks");
-    const button = document.getElementById("menuButton");
-
-    nav.classList.toggle("open");
-
-    button.setAttribute(
-        "aria-expanded",
-        nav.classList.contains("open")
-    );
-
-}
-
-
-// CLOSE MOBILE MENU AFTER CLICKING A LINK
-
-document.querySelectorAll("#navlinks a").forEach(link => {
-
-    link.addEventListener("click", () => {
-
-        document.getElementById("navlinks").classList.remove("open");
-
-        document.getElementById("menuButton")
-            .setAttribute("aria-expanded", "false");
-
-    });
-
-});
-
-
-// FLOATING INQUIRY DROPDOWN
-
-function toggleInquiry() {
-
-    const menu = document.getElementById("inquiryMenu");
-    const button = document.getElementById("inquiryButton");
-
-    menu.classList.toggle("show");
-
-    button.setAttribute(
-        "aria-expanded",
-        menu.classList.contains("show")
-    );
-
-}
-
-
-// CLOSE INQUIRY DROPDOWN WHEN CLICKING OUTSIDE
-
-document.addEventListener("click", function(event) {
-
-    const wrapper = document.querySelector(".inquiry-wrapper");
-
-    if (!wrapper.contains(event.target)) {
-
-        document.getElementById("inquiryMenu")
-            .classList.remove("show");
-
-        document.getElementById("inquiryButton")
-            .setAttribute("aria-expanded", "false");
-
-    }
-
-});
-
-
-// CLOSE DROPDOWN WITH ESCAPE KEY
-
-document.addEventListener("keydown", function(event) {
-
-    if (event.key === "Escape") {
-
-        document.getElementById("inquiryMenu")
-            .classList.remove("show");
-
-        document.getElementById("inquiryButton")
-            .setAttribute("aria-expanded", "false");
-
-    }
-
-});
-
-</script>
-
-</body>
-</html>
-
+  
