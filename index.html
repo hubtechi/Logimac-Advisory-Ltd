@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<link rel="stylesheet" href="inquiry-widget.css">
 <title>Logimac Advisory | Insight. Strategy. Growth.</title>
 
 <meta name="description" content="Logimac Advisory provides business advisory, legal advisory, travel consultancy and customer experience training and management services.">
@@ -2073,18 +2073,68 @@ document.getElementById('contactForm').addEventListener('submit', function(e) {
 
 <script>
     
-/* ==================================
-   LOGIMAC CONTACT DETAILS
-   UPDATE THESE DETAILS LATER
-================================== */
+
+/* ==========================================
+   LOGIMAC ADVISORY
+   SHARED INQUIRY SYSTEM
+========================================== */
 
 const LOGIMAC = {
-  whatsapp: "256781519693",
-  phone: "+256700000000",
-  email: "info@example.com"
+    whatsapp: "256781519693",
+    phone: "+256700000000",
+    email: "info@example.com"
 };
 
-/* Floating menu controls */
+
+/* ==========================================
+   SERVICE CONFIGURATION
+========================================== */
+
+const SERVICES = {
+
+    "index.html": {
+        name: "General Inquiry",
+        message: "I would like to learn more about Logimac Advisory and your professional services."
+    },
+
+    "business-advisory.html": {
+        name: "Business Advisory",
+        message: "I am interested in your Business Advisory services. I would appreciate more information about your business consulting, strategy, planning and business development solutions."
+    },
+
+    "legal-advisory.html": {
+        name: "Legal Advisory",
+        message: "I am interested in your Legal Advisory services. Kindly share more information about your professional legal guidance, compliance support and documentation services."
+    },
+
+    "travel-consultancy.html": {
+        name: "Travel Consultancy",
+        message: "I am interested in your Travel Consultancy services. Kindly share more information about your travel planning, visa assistance and travel advisory services."
+    },
+
+    "customer-experience.html": {
+        name: "Customer Experience",
+        message: "I am interested in your Customer Experience services. Kindly share more information about CX training, customer service staffing, contact centre management, CX audits and outsourced customer support."
+    }
+
+};
+
+
+/* ==========================================
+   IDENTIFY CURRENT SERVICE PAGE
+========================================== */
+
+const currentPage = window.location.pathname
+    .split("/")
+    .pop()
+    .toLowerCase() || "index.html";
+
+const currentService = SERVICES[currentPage] || SERVICES["index.html"];
+
+
+/* ==========================================
+   FLOATING MENU ELEMENTS
+========================================== */
 
 const toggle = document.getElementById("inquiryToggle");
 const panel = document.getElementById("inquiryPanel");
@@ -2093,100 +2143,193 @@ const arrow = document.getElementById("inquiryArrow");
 const options = document.getElementById("inquiry-options");
 const formSection = document.getElementById("logimac-form");
 
+
+/* ==========================================
+   INITIALISE SERVICE SELECTION
+========================================== */
+
+const serviceSelect = document.getElementById("inquiryService");
+
+if (serviceSelect) {
+
+    const serviceExists = [...serviceSelect.options].some(
+        option => option.value === currentService.name
+    );
+
+    if (!serviceExists) {
+
+        const option = document.createElement("option");
+
+        option.value = currentService.name;
+        option.textContent = currentService.name;
+
+        serviceSelect.appendChild(option);
+
+    }
+
+    serviceSelect.value = currentService.name;
+}
+
+
+/* ==========================================
+   OPEN & CLOSE FLOATING PANEL
+========================================== */
+
 function openPanel() {
-  panel.classList.add("active");
-  toggle.setAttribute("aria-expanded", "true");
-  arrow.textContent = "⌄";
+
+    panel.classList.add("active");
+
+    toggle.setAttribute("aria-expanded", "true");
+
+    arrow.textContent = "⌄";
+
 }
 
 function closePanel() {
-  panel.classList.remove("active");
-  toggle.setAttribute("aria-expanded", "false");
-  arrow.textContent = "⌃";
+
+    panel.classList.remove("active");
+
+    toggle.setAttribute("aria-expanded", "false");
+
+    arrow.textContent = "⌃";
+
 }
 
-toggle.addEventListener("click", () => {
-  if (panel.classList.contains("active")) {
-    closePanel();
-  } else {
-    openPanel();
-  }
-});
+if (toggle && panel && arrow) {
+
+    toggle.addEventListener("click", () => {
+
+        if (panel.classList.contains("active")) {
+            closePanel();
+        } else {
+            openPanel();
+        }
+
+    });
+
+}
 
 document.getElementById("inquiryClose")
-.addEventListener("click", closePanel);
+    ?.addEventListener("click", closePanel);
 
-/* WhatsApp contact */
+
+/* ==========================================
+   WHATSAPP INQUIRY
+========================================== */
 
 document.getElementById("inquiryWhatsapp")
-.addEventListener("click", function(e) {
-  e.preventDefault();
+    ?.addEventListener("click", function(e) {
 
-  const service = document.getElementById("inquiryService").value;
+        e.preventDefault();
 
-  const message = service
-    ? `Hello Logimac Advisory, I would like to inquire about ${service}.`
-    : "Hello Logimac Advisory, I would like to make an inquiry about your services.";
+        const service = serviceSelect?.value || currentService.name;
 
-  window.open(
-    "https://wa.me/" + LOGIMAC.whatsapp +
-    "?text=" + encodeURIComponent(message),
-    "_blank"
-  );
-});
+        const selectedService = SERVICES[currentPage];
 
-/* Direct phone call */
+        const message = selectedService && service === currentService.name
+            ? "Hello Logimac Advisory,\n\n" + currentService.message + "\n\nI look forward to hearing from you.\n\nThank you."
+            : `Hello Logimac Advisory,\n\nI would like to inquire about ${service}. Kindly share more information about your services and how we can work together.`;
 
-document.getElementById("inquiryCall")
-.href = "tel:" + LOGIMAC.phone;
+        const whatsappURL =
+            "https://wa.me/" + LOGIMAC.whatsapp +
+            "?text=" + encodeURIComponent(message);
 
-/* Show inquiry form */
+        window.open(
+            whatsappURL,
+            "_blank",
+            "noopener,noreferrer"
+        );
+
+    });
+
+
+/* ==========================================
+   DIRECT TELEPHONE CALL
+========================================== */
+
+const callButton = document.getElementById("inquiryCall");
+
+if (callButton) {
+    callButton.href = "tel:" + LOGIMAC.phone;
+}
+
+
+/* ==========================================
+   SHOW EMAIL INQUIRY FORM
+========================================== */
 
 document.getElementById("openInquiryForm")
-.addEventListener("click", () => {
-  options.style.display = "none";
-  formSection.classList.add("active");
-});
+    ?.addEventListener("click", () => {
 
-/* Return to contact options */
+        options.style.display = "none";
+
+        formSection.classList.add("active");
+
+    });
+
+
+/* ==========================================
+   RETURN TO CONTACT OPTIONS
+========================================== */
 
 document.getElementById("backToOptions")
-.addEventListener("click", () => {
-  formSection.classList.remove("active");
-  options.style.display = "block";
-});
+    ?.addEventListener("click", () => {
 
-/* Email inquiry submission */
+        formSection.classList.remove("active");
+
+        options.style.display = "block";
+
+    });
+
+
+/* ==========================================
+   EMAIL INQUIRY SUBMISSION
+========================================== */
 
 document.getElementById("logimacInquiryForm")
-.addEventListener("submit", function(e) {
-  e.preventDefault();
+    ?.addEventListener("submit", function(e) {
 
-  const name = document.getElementById("inquiryName").value;
-  const email = document.getElementById("inquiryEmail").value;
-  const service = document.getElementById("inquiryService").value;
-  const message = document.getElementById("inquiryMessage").value;
+        e.preventDefault();
 
-  const subject = encodeURIComponent(
-    "Website Inquiry - " + service
-  );
+        const name = document.getElementById("inquiryName").value;
 
-  const body = encodeURIComponent(
-    "New inquiry from Logimac website\n\n" +
-    "Name: " + name + "\n" +
-    "Email: " + email + "\n" +
-    "Service: " + service + "\n\n" +
-    "Message:\n" + message
-  );
+        const email = document.getElementById("inquiryEmail").value;
 
-  window.location.href =
-    "mailto:" + LOGIMAC.email +
-    "?subject=" + subject +
-    "&body=" + body;
-});
-</script>
+        const service = serviceSelect?.value || currentService.name;
 
-<!-- END LOGIMAC FLOATING INQUIRY SYSTEM -->
+        const message = document.getElementById("inquiryMessage").value;
+
+        const subject = encodeURIComponent(
+            "Website Inquiry - " + service
+        );
+
+        const body = encodeURIComponent(
+
+            "New inquiry from Logimac Advisory website\n\n" +
+
+            "Name: " + name + "\n" +
+
+            "Email: " + email + "\n" +
+
+            "Service: " + service + "\n\n" +
+
+            "Message:\n" + message
+
+        );
+
+        window.location.href =
+            "mailto:" + LOGIMAC.email +
+            "?subject=" + subject +
+            "&body=" + body;
+
+    });
+
+
+/* ==========================================
+   END LOGIMAC INQUIRY SYSTEM
+========================================== */
+
+    <script src="inquiry-widget.js" defer></script>
 
 </body>
 </html>
