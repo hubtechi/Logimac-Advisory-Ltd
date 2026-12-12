@@ -1,12 +1,459 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Customer Experience Training & Management | Logimac Advisory</title><meta name="description" content="Customer experience training, staffing, contact centre management, CX audits and outsourced customer support from Logimac Advisory."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><link rel="stylesheet" href="service-pages.css"></head><body>
-<header class="site-header"><div class="container nav"><a class="brand" href="index.html#home"><img src="logimac-logo.jpg" alt="Logimac Advisory logo"></a><button class="menu" onclick="document.getElementById('navlinks').classList.toggle('open')" aria-label="Open navigation"><i class="fa-solid fa-bars"></i></button><nav class="navlinks" id="navlinks"><a href="index.html#home">Home</a><a href="index.html#about">About Us</a><a href="index.html#services">Our Services</a><a href="index.html#why">Why Choose Us</a><a href="index.html#contact">Contact</a></nav><a class="nav-cta" href="index.html#contact">Get Consultation <i class="fa-solid fa-arrow-right"></i></a></div></header>
-<main><section class="cx-intro"><div class="container cx-intro-grid"><div><div class="eyebrow">Logimac Advisory · Customer Experience</div><h1>Building Customer-Centric Organisations.</h1><p>Training, consultancy, staffing and professional service management for exceptional service. We help organisations focus on the real problem, not imagination.</p><br><a class="btn btn-light" href="index.html#contact">Explore CX Services <i class="fa-solid fa-arrow-right"></i></a></div><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1100&auto=format&fit=crop" alt="Customer experience team collaborating in a professional office"></div></section>
-<section class="section alt"><div class="container"><div class="section-heading"><div class="eyebrow">Our CX Services</div><h2 class="section-title">Customer Experience, Training & Management</h2><p>Explore the service areas and capabilities presented in the Logimac company flyer.</p></div><div class="cx-services">
-<article class="cx-card"><div class="cx-card-head"><i class="icon fa-solid fa-graduation-cap"></i><h3>CX Training & Development</h3></div><div class="cx-card-body"><ul><li>Customer Care & Service Excellence</li><li>Communication & Call Handling</li><li>Complaint Management</li><li>Customer Experience Management</li><li>Sales & Retention Skills</li><li>Leadership in Service</li></ul></div></article>
-<article class="cx-card"><div class="cx-card-head"><i class="icon fa-solid fa-users"></i><h3>Customer Service Staffing</h3></div><div class="cx-card-body"><ul><li>Trained Customer Care Agents</li><li>Receptionists & Front Desk Staff</li><li>Contact Centre Agents</li><li>Customer Experience Officers</li><li>Guest Relations Officers</li></ul></div></article>
-<article class="cx-card"><div class="cx-card-head"><i class="icon fa-solid fa-headset"></i><h3>Contact Centre Management</h3></div><div class="cx-card-body"><ul><li>Inbound & Outbound Calls</li><li>Agent Performance Management</li><li>SLA & Quality Assurance</li><li>Reporting & Analytics</li><li>Retention Campaigns</li></ul></div></article>
-<article class="cx-card"><div class="cx-card-head"><i class="icon fa-solid fa-magnifying-glass-chart"></i><h3>CX Audits & Consultancy</h3></div><div class="cx-card-body"><ul><li>Customer Experience Audits</li><li>Customer Satisfaction Surveys</li><li>Service Improvement Strategies</li></ul></div></article>
-<article class="cx-card wide"><div class="cx-card-head"><i class="icon fa-solid fa-handshake"></i><h3>Outsourced Customer Support</h3></div><div class="cx-card-body"><ul><li>Telephone, Email & WhatsApp Support</li><li>Customer Follow-ups</li><li>Complaint Resolution</li></ul></div></article>
-</div></div></section>
-<section class="section"><div class="container"><div class="why-panel"><h2>Why Choose Us?</h2><ul class="why-list"><li>Professional and experienced team</li><li>Tailored solutions</li><li>Measurable results</li><li>Customer-focused approach</li></ul></div></div></section><section class="section"><div class="container"><div class="cta"><h2>Let's Improve the Customer Experience</h2><p>Talk to Logimac Advisory about CX training, staffing, contact centre management, audits or outsourced customer support.</p><a class="btn btn-light" href="index.html#contact">Partner With Us Today <i class="fa-solid fa-arrow-right"></i></a></div></div></section></main>
-<footer><div class="container"><div class="footer-grid"><div><div class="footer-brand">LOGIMAC ADVISORY</div><p>Practical Solutions. Professional Excellence.<br>Insight. Strategy. Growth.</p></div><div><h4>Quick Links</h4><div class="footer-links"><a href="index.html#home">Home</a><a href="index.html#about">About Us</a><a href="index.html#services">Our Services</a><a href="index.html#contact">Contact</a></div></div><div><h4>Our Services</h4><div class="footer-links"><a href="business-advisory.html">Business Advisory</a><a href="legal-advisory.html">Legal Advisory</a><a href="travel-consultancy.html">Travel Consultancy</a><a href="customer-experience.html">Customer Experience</a></div></div></div><div class="footer-bottom">© 2026 Logimac Advisory. All Rights Reserved. · Each day brings us closer to you.</div></div></footer><a class="back-top" href="#top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Experience Training & Management | Logimac Advisory</title>
+
+    <meta
+        name="description"
+        content="Customer experience training, staffing, contact centre management, CX audits and outsourced customer support from Logimac Advisory."
+    >
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="service-pages.css">
+</head>
+
+<body id="top">
+
+    <!-- ================= HEADER & NAVIGATION ================= -->
+
+    <header class="site-header">
+        <div class="container nav">
+
+            <!-- Logo -->
+            <a class="brand" href="index.html#home">
+                <img
+                    src="logimac-logo.jpg"
+                    alt="Logimac Advisory logo"
+                >
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button
+                class="menu"
+                onclick="toggleMenu()"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navlinks"
+            >
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="navlinks" id="navlinks">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#about">About Us</a>
+                <a href="index.html#services">Our Services</a>
+                <a href="index.html#why">Why Choose Us</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+
+            <!-- Navigation CTA -->
+            <a class="nav-cta" href="index.html#contact">
+                Get Consultation
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main>
+
+        <!-- HERO / INTRODUCTION SECTION -->
+
+        <section class="cx-intro">
+            <div class="container cx-intro-grid">
+
+                <div class="cx-intro-content">
+
+                    <div class="eyebrow">
+                        Logimac Advisory · Customer Experience
+                    </div>
+
+                    <h1>
+                        Building Customer-Centric Organisations.
+                    </h1>
+
+                    <p>
+                        Training, consultancy, staffing and professional
+                        service management for exceptional service.
+                        We help organisations focus on the real problem,
+                        not imagination.
+                    </p>
+
+                    <br>
+
+                    <a class="btn btn-light" href="index.html#contact">
+                        Explore CX Services
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+                <!-- Hero Image -->
+                <img
+                    src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1100&auto=format&fit=crop"
+                    alt="Customer experience team collaborating in a professional office"
+                >
+
+            </div>
+        </section>
+
+
+        <!-- ================= OUR CX SERVICES ================= -->
+
+        <section class="section alt">
+            <div class="container">
+
+                <!-- Section Heading -->
+                <div class="section-heading">
+
+                    <div class="eyebrow">
+                        Our CX Services
+                    </div>
+
+                    <h2 class="section-title">
+                        Customer Experience, Training & Management
+                    </h2>
+
+                    <p>
+                        Explore the service areas and capabilities
+                        presented in the Logimac company flyer.
+                    </p>
+
+                </div>
+
+
+                <!-- Services Grid -->
+                <div class="cx-services">
+
+                    <!-- Service 1: Training -->
+                    <article class="cx-card">
+
+                        <div class="cx-card-head">
+                            <i class="icon fa-solid fa-graduation-cap"></i>
+
+                            <h3>
+                                CX Training & Development
+                            </h3>
+                        </div>
+
+                        <div class="cx-card-body">
+                            <ul>
+                                <li>Customer Care & Service Excellence</li>
+                                <li>Communication & Call Handling</li>
+                                <li>Complaint Management</li>
+                                <li>Customer Experience Management</li>
+                                <li>Sales & Retention Skills</li>
+                                <li>Leadership in Service</li>
+                            </ul>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Service 2: Staffing -->
+                    <article class="cx-card">
+
+                        <div class="cx-card-head">
+                            <i class="icon fa-solid fa-users"></i>
+
+                            <h3>
+                                Customer Service Staffing
+                            </h3>
+                        </div>
+
+                        <div class="cx-card-body">
+                            <ul>
+                                <li>Trained Customer Care Agents</li>
+                                <li>Receptionists & Front Desk Staff</li>
+                                <li>Contact Centre Agents</li>
+                                <li>Customer Experience Officers</li>
+                                <li>Guest Relations Officers</li>
+                            </ul>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Service 3: Contact Centre -->
+                    <article class="cx-card">
+
+                        <div class="cx-card-head">
+                            <i class="icon fa-solid fa-headset"></i>
+
+                            <h3>
+                                Contact Centre Management
+                            </h3>
+                        </div>
+
+                        <div class="cx-card-body">
+                            <ul>
+                                <li>Inbound & Outbound Calls</li>
+                                <li>Agent Performance Management</li>
+                                <li>SLA & Quality Assurance</li>
+                                <li>Reporting & Analytics</li>
+                                <li>Retention Campaigns</li>
+                            </ul>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Service 4: Audits and Consultancy -->
+                    <article class="cx-card">
+
+                        <div class="cx-card-head">
+                            <i class="icon fa-solid fa-magnifying-glass-chart"></i>
+
+                            <h3>
+                                CX Audits & Consultancy
+                            </h3>
+                        </div>
+
+                        <div class="cx-card-body">
+                            <ul>
+                                <li>Customer Experience Audits</li>
+                                <li>Customer Satisfaction Surveys</li>
+                                <li>Service Improvement Strategies</li>
+                            </ul>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Service 5: Outsourced Support -->
+                    <article class="cx-card wide">
+
+                        <div class="cx-card-head">
+                            <i class="icon fa-solid fa-handshake"></i>
+
+                            <h3>
+                                Outsourced Customer Support
+                            </h3>
+                        </div>
+
+                        <div class="cx-card-body">
+                            <ul>
+                                <li>Telephone, Email & WhatsApp Support</li>
+                                <li>Customer Follow-ups</li>
+                                <li>Complaint Resolution</li>
+                            </ul>
+                        </div>
+
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= WHY CHOOSE US ================= -->
+
+        <section class="section">
+            <div class="container">
+
+                <div class="why-panel">
+
+                    <h2>
+                        Why Choose Us?
+                    </h2>
+
+                    <ul class="why-list">
+                        <li>Professional and experienced team</li>
+                        <li>Tailored solutions</li>
+                        <li>Measurable results</li>
+                        <li>Customer-focused approach</li>
+                    </ul>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= CALL TO ACTION ================= -->
+
+        <section class="section">
+            <div class="container">
+
+                <div class="cta">
+
+                    <h2>
+                        Let's Improve the Customer Experience
+                    </h2>
+
+                    <p>
+                        Talk to Logimac Advisory about CX training,
+                        staffing, contact centre management, audits
+                        or outsourced customer support.
+                    </p>
+
+                    <a class="btn btn-light" href="index.html#contact">
+                        Partner With Us Today
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <!-- Company Information -->
+                <div>
+
+                    <div class="footer-brand">
+                        LOGIMAC ADVISORY
+                    </div>
+
+                    <p>
+                        Practical Solutions. Professional Excellence.
+                        <br>
+                        Insight. Strategy. Growth.
+                    </p>
+
+                </div>
+
+
+                <!-- Quick Links -->
+                <div>
+
+                    <h4>Quick Links</h4>
+
+                    <div class="footer-links">
+                        <a href="index.html#home">Home</a>
+                        <a href="index.html#about">About Us</a>
+                        <a href="index.html#services">Our Services</a>
+                        <a href="index.html#contact">Contact</a>
+                    </div>
+
+                </div>
+
+
+                <!-- Services Links -->
+                <div>
+
+                    <h4>Our Services</h4>
+
+                    <div class="footer-links">
+                        <a href="business-advisory.html">Business Advisory</a>
+                        <a href="legal-advisory.html">Legal Advisory</a>
+                        <a href="travel-consultancy.html">Travel Consultancy</a>
+                        <a href="customer-experience.html">Customer Experience</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                © 2026 Logimac Advisory. All Rights Reserved.
+                · Each day brings us closer to you.
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- ================= BACK TO TOP ================= -->
+
+    <a
+        class="back-top"
+        href="#top"
+        aria-label="Back to top"
+    >
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.getElementById("navlinks");
+            const menuButton = document.querySelector(".menu");
+
+            navLinks.classList.toggle("open");
+
+            const isOpen = navLinks.classList.contains("open");
+
+            menuButton.setAttribute("aria-expanded", isOpen);
+        }
+
+        // Close mobile menu after clicking a navigation link
+        document.querySelectorAll(".navlinks a").forEach(link => {
+            link.addEventListener("click", () => {
+                document.getElementById("navlinks").classList.remove("open");
+
+                document.querySelector(".menu")
+                    .setAttribute("aria-expanded", "false");
+            });
+        });
+    </script>
+
+  
+<!-- FLOATING CONTACT WIDGET -->
+
+<div class="floating-contact">
+
+    <!-- WhatsApp Button -->
+    <a
+        href="https://wa.me/256XXXXXXXXX?text=Hello%20Logimac%20Advisory%2C%20I%20would%20like%20to%20make%20an%20inquiry%20about%20your%20Customer%20Experience%20services."
+        class="floating-btn whatsapp-btn"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat with Logimac Advisory on WhatsApp"
+    >
+        <i class="fa-brands fa-whatsapp"></i>
+        <span>WhatsApp Inquiry</span>
+    </a>
+
+    <!-- Call Button -->
+    <a
+        href="tel:+256XXXXXXXXX"
+        class="floating-btn call-btn"
+        aria-label="Call Logimac Advisory"
+    >
+        <i class="fa-solid fa-phone"></i>
+        <span>Call Logimac</span>
+    </a>
+
+</div>
+
+
+</body>
+</html>
