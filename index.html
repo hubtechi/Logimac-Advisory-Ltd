@@ -1046,8 +1046,8 @@ footer {
     color: var(--dark);
     margin: 0;
 }
-.lx-media { aspect-ratio: 4 / 3; overflow: hidden; background: var(--cream); }
-.lx-media img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.lx-media { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: var(--cream); }
+.lx-media img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; object-fit: cover; }
 .lx-caption {
     display: flex;
     flex-direction: column;
@@ -1371,86 +1371,7 @@ footer {
 </section>
 
 
-<!--                 <figure class="lx-slide" role="group" aria-roledescription="slide" aria-label="1 of 8">
-                    <div class="lx-media"><img src="slides/growth-skyline.jpg" alt="Business professional overlooking a city skyline with a rising growth chart" style="object-position:50% 40%"></div>
-                    <figcaption class="lx-caption">
-                        <span class="lx-tag">Logimac Advisory</span>
-                        <h3>Insight. Strategy. Growth.</h3>
-                        <p>Practical guidance for individuals, businesses and organisations working toward their goals.</p>
-                        <a class="lx-link" href="#contact">Get Consultation <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-                    </figcaption>
-                </figure>
-
-                <figure class="lx-slide" role="group" aria-roledescription="slide" aria-label="2 of 8">
-                    <div class="lx-media"><img src="slides/business-meeting.jpg" alt="Four colleagues reviewing business reports and charts around a boardroom table" style="object-position:50% 45%" loading="lazy"></div>
-                    <figcaption class="lx-caption">
-                        <span class="lx-tag">Business Advisory</span>
-                        <h3>Strategy built around your numbers</h3>
-                        <p>Work through reports, plans and decisions with a team that keeps your goals in view.</p>
-                        <a class="lx-link" href="business-advisory.html">Explore Business Advisory <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-                    </figcaption>
-                </figure>
-
-                <figure class="lx-slide" role="group" aria-roledescription="slide" aria-label="3 of 8">
-                    <div class="lx-media"><img src="slides/team-collaboration.jpg" alt="Smiling colleagues gathered around a laptop" style="object-position:50% 30%" loading="lazy"></div>
-                    <figcaption class="lx-caption">
-                        <span class="lx-tag">Customer Experience</span>
-                        <h3>Teams that serve customers well</h3>
-                        <p>Training and management support to improve service delivery, team performance and customer satisfaction.</p>
-                        <a class="lx-link" href="customer-experience.html">Explore CX Services <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-                    </figcaption>
-                </figure>
-
-                <figure class="lx-slide" role="group" aria-roledescription="slide" aria-label="4 of 8">
-                    <div class="lx-media"><img src="slides/training-session.jpg" alt="Presenter leading a team session in front of performance dashboards" style="object-position:50% 40%" loading="lazy"></div>
-                    <figcaption class="lx-caption">
-                        <span class="lx-tag">Customer Experience Training</span>
-                        <h3>Training your team can put to use</h3>
-                        <p>Practical sessions that help teams handle customer interactions with confidence.</p>
-                        <a class="lx-link" href="customer-experience.html">Explore CX Services <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-                    </figcaption>
-                </figure>
-
-                <figure class="lx-slide" role="group" aria-roledescription="slide" aria-label="5 of 8">
-                    <div class="lx-media"><img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=900&h=675&fit=crop" alt="Travel luggage and planning essentials" style="object-position:50% 50%" loading="lazy"></div>
-                    <figcaption class="lx-caption">
-                        <span class="lx-tag">Travel Consultancy</span>
-                        <h3>Travel planning made simpler</h3>
-                        <p>Visa assistance, tours and travel documentation support, organised from your first question.</p>
-                        <a class="lx-link" href="travel-consultancy.html">Explore Travel <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-                    </figcaption>
-                </figure>
-
-                <figure class="lx-slide" role="group" aria-roledescription="slide" aria-label="6 of 8">
-                    <div class="lx-media"><img src="slides/legal-consultation.jpg" alt="A man and a woman discussing documents beside a laptop" style="object-position:50% 40%" loading="lazy"></div>
-                    <figcaption class="lx-caption">
-                        <span class="lx-tag">Legal Advisory</span>
-                        <h3>Clear guidance on documents and compliance</h3>
-                        <p>Professional guidance on legal matters, documentation and compliance, explained in plain language.</p>
-                        <a class="lx-link" href="legal-advisory.html">Explore Legal Advisory <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-                    </figcaption>
-                </figure>
-
-                <figure class="lx-slide" role="group" aria-roledescription="slide" aria-label="7 of 8">
-                    <div class="lx-media"><img src="slides/growth-planning.jpg" alt="Colleagues planning around a wooden table with a growth presentation on screen" style="object-position:50% 35%" loading="lazy"></div>
-                    <figcaption class="lx-caption">
-                        <span class="lx-tag">Business Advisory</span>
-                        <h3>Planning for growth with your team</h3>
-                        <p>Turn goals into a plan your team can follow, with steps you can measure.</p>
-                        <a class="lx-link" href="business-advisory.html">Explore Business Advisory <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-                    </figcaption>
-                </figure>
-
-                <figure class="lx-slide" role="group" aria-roledescription="slide" aria-label="8 of 8">
-                    <div class="lx-media"><img src="slides/client-consultation.jpg" alt="Advisor speaking with a client during a consultation" style="object-position:35% 50%" loading="lazy"></div>
-                    <figcaption class="lx-caption">
-                        <span class="lx-tag">Consultation</span>
-                        <h3>Start with a conversation</h3>
-                        <p>Tell us what you need and we will help you decide the right next step.</p>
-                        <a class="lx-link" href="#contact">Get Consultation <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-                    </figcaption>
-                </figure>
-HOW -->
+<!-- SLIDESHOW -->
 
 <section class="section lx-showcase" id="showcase" aria-labelledby="lxShowTitle">
 
@@ -1475,7 +1396,7 @@ HOW -->
             <div class="lx-track" id="lxTrack">
 
                 <figure class="lx-slide" role="group" aria-roledescription="slide" aria-label="1 of 8">
-                    <div class="lx-media"><img src="slides/growth-skyline.jpg" alt="Business professional overlooking a city skyline with a rising growth chart" style="object-position:50% 40%"></div>
+                    <div class="lx-media"><img src="slide-growth-skyline.jpg" alt="Business professional overlooking a city skyline with a rising growth chart" style="object-position:50% 40%"></div>
                     <figcaption class="lx-caption">
                         <span class="lx-tag">Logimac Advisory</span>
                         <h3>Insight. Strategy. Growth.</h3>
@@ -1485,7 +1406,7 @@ HOW -->
                 </figure>
 
                 <figure class="lx-slide" role="group" aria-roledescription="slide" aria-label="2 of 8">
-                    <div class="lx-media"><img src="slides/business-meeting.jpg" alt="Four colleagues reviewing business reports and charts around a boardroom table" style="object-position:50% 45%" loading="lazy"></div>
+                    <div class="lx-media"><img src="slide-business-meeting.jpg" alt="Four colleagues reviewing business reports and charts around a boardroom table" style="object-position:50% 45%"></div>
                     <figcaption class="lx-caption">
                         <span class="lx-tag">Business Advisory</span>
                         <h3>Strategy built around your numbers</h3>
@@ -1495,7 +1416,7 @@ HOW -->
                 </figure>
 
                 <figure class="lx-slide" role="group" aria-roledescription="slide" aria-label="3 of 8">
-                    <div class="lx-media"><img src="slides/team-collaboration.jpg" alt="Smiling colleagues gathered around a laptop" style="object-position:50% 30%" loading="lazy"></div>
+                    <div class="lx-media"><img src="slide-team-collaboration.jpg" alt="Smiling colleagues gathered around a laptop" style="object-position:50% 30%"></div>
                     <figcaption class="lx-caption">
                         <span class="lx-tag">Customer Experience</span>
                         <h3>Teams that serve customers well</h3>
@@ -1505,7 +1426,7 @@ HOW -->
                 </figure>
 
                 <figure class="lx-slide" role="group" aria-roledescription="slide" aria-label="4 of 8">
-                    <div class="lx-media"><img src="slides/training-session.jpg" alt="Presenter leading a team session in front of performance dashboards" style="object-position:50% 40%" loading="lazy"></div>
+                    <div class="lx-media"><img src="slide-training-session.jpg" alt="Presenter leading a team session in front of performance dashboards" style="object-position:50% 40%"></div>
                     <figcaption class="lx-caption">
                         <span class="lx-tag">Customer Experience Training</span>
                         <h3>Training your team can put to use</h3>
@@ -1515,7 +1436,7 @@ HOW -->
                 </figure>
 
                 <figure class="lx-slide" role="group" aria-roledescription="slide" aria-label="5 of 8">
-                    <div class="lx-media"><img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=900&h=675&fit=crop" alt="Travel luggage and planning essentials" style="object-position:50% 50%" loading="lazy"></div>
+                    <div class="lx-media"><img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=900&h=675&fit=crop" alt="Travel luggage and planning essentials" style="object-position:50% 50%"></div>
                     <figcaption class="lx-caption">
                         <span class="lx-tag">Travel Consultancy</span>
                         <h3>Travel planning made simpler</h3>
@@ -1525,7 +1446,7 @@ HOW -->
                 </figure>
 
                 <figure class="lx-slide" role="group" aria-roledescription="slide" aria-label="6 of 8">
-                    <div class="lx-media"><img src="slides/legal-consultation.jpg" alt="A man and a woman discussing documents beside a laptop" style="object-position:50% 40%" loading="lazy"></div>
+                    <div class="lx-media"><img src="slide-legal-consultation.jpg" alt="A man and a woman discussing documents beside a laptop" style="object-position:50% 40%"></div>
                     <figcaption class="lx-caption">
                         <span class="lx-tag">Legal Advisory</span>
                         <h3>Clear guidance on documents and compliance</h3>
@@ -1535,7 +1456,7 @@ HOW -->
                 </figure>
 
                 <figure class="lx-slide" role="group" aria-roledescription="slide" aria-label="7 of 8">
-                    <div class="lx-media"><img src="slides/growth-planning.jpg" alt="Colleagues planning around a wooden table with a growth presentation on screen" style="object-position:50% 35%" loading="lazy"></div>
+                    <div class="lx-media"><img src="slide-growth-planning.jpg" alt="Colleagues planning around a wooden table with a growth presentation on screen" style="object-position:50% 35%"></div>
                     <figcaption class="lx-caption">
                         <span class="lx-tag">Business Advisory</span>
                         <h3>Planning for growth with your team</h3>
@@ -1545,7 +1466,7 @@ HOW -->
                 </figure>
 
                 <figure class="lx-slide" role="group" aria-roledescription="slide" aria-label="8 of 8">
-                    <div class="lx-media"><img src="slides/client-consultation.jpg" alt="Advisor speaking with a client during a consultation" style="object-position:35% 50%" loading="lazy"></div>
+                    <div class="lx-media"><img src="slide-client-consultation.jpg" alt="Advisor speaking with a client during a consultation" style="object-position:35% 50%"></div>
                     <figcaption class="lx-caption">
                         <span class="lx-tag">Consultation</span>
                         <h3>Start with a conversation</h3>

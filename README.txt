@@ -32,9 +32,9 @@ The page content is based on the Logimac flyer and the existing website copy. Co
 =====================================================
 UPDATE: SLIDESHOW, LEGAL PAGES AND EXTRAS
 =====================================================
-Upload ALL files, including the new "slides" folder, to the same place as index.html.
+Upload ALL files, including the seven slide-*.jpg photos, to the same place as index.html (no folders needed).
 
-New: slides/ (photos for the slideshow), privacy.html, terms.html, cookies.html.
+New: slide-*.jpg (photos for the slideshow), privacy.html, terms.html, cookies.html.
 Changed: index.html, service-pages.css, and the footers of the four service pages.
 
 BEFORE YOU PUBLISH
