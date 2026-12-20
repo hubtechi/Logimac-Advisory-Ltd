@@ -1281,3 +1281,70 @@ body {
 /* =====================================================
    END OF LOGIMAC SHARED SERVICE STYLESHEET
 ===================================================== */
+
+
+/* =====================================================
+   POLICY PAGES + FOOTER LEGAL LINKS
+===================================================== */
+
+.hero-policy {
+    background: linear-gradient(135deg, var(--dark-burgundy), var(--burgundy));
+    color: #fff;
+}
+
+.hero-policy .hero-copy {
+    padding: 80px 0 64px;
+    max-width: 760px;
+}
+
+.hero-policy .eyebrow { color: #f0c978; }
+
+.hero-policy h1 { font-size: clamp(34px, 5vw, 54px); }
+
+.hero-policy p { color: rgba(255,255,255,.85); }
+
+.policy-prose {
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+.policy-prose h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: var(--burgundy);
+    margin: 38px 0 12px;
+}
+
+.policy-prose h2:first-child { margin-top: 0; }
+
+.policy-prose p,
+.policy-prose li {
+    color: #3d393f;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.policy-prose ul { padding-left: 22px; margin-bottom: 14px; }
+
+.policy-prose a { color: var(--burgundy); text-decoration: underline; font-weight: 600; }
+
+.policy-prose .todo {
+    background: #fff3cd;
+    color: #5c4300;
+    padding: 1px 6px;
+    border-radius: 3px;
+}
+
+.lx-legal-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 22px;
+    margin-bottom: 14px;
+    font-size: 13px;
+}
+
+.lx-legal-links a { color: #f3d9a0; text-decoration: underline; }
+.lx-legal-links a:hover { color: #fff; }
+
+.lx-footnote { max-width: 760px; margin: 0 auto 14px; font-size: 12px; opacity: .8; }

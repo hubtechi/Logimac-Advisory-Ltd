@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cookie Policy | Logimac Advisory</title>
+<meta name="description" content="What the Logimac Advisory website stores on your device.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="service-pages.css">
+</head>
+<body id="top">
+<header class="site-header">
+<div class="container nav">
+<a class="brand" href="index.html#home"><img src="logimac-logo.jpg" alt="Logimac Advisory logo"></a>
+<button class="menu" id="menuButton" onclick="toggleMenu()" aria-label="Open navigation" aria-expanded="false" aria-controls="navlinks"><i class="fa-solid fa-bars"></i></button>
+<nav class="navlinks" id="navlinks">
+<a href="index.html#home">Home</a><a href="index.html#about">About Us</a><a href="index.html#services">Our Services</a><a href="index.html#why">Why Choose Us</a><a href="index.html#contact">Contact</a>
+</nav>
+<a class="nav-cta" href="index.html#contact">Get Consultation <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</header>
+<main>
+<section class="hero hero-policy"><div class="container"><div class="hero-copy">
+<div class="eyebrow">Logimac Advisory</div>
+<h1>Cookie Policy</h1>
+<p>What this website stores on your device.</p>
+</div></div></section>
+<section class="section"><div class="container"><div class="policy-prose">
+<h2>Our cookies</h2>
+<p>This website does not set cookies of its own and has no analytics, advertising or tracking tools.</p>
+
+<h2>Other companies' services</h2>
+<p>To show the site, your browser loads files from other companies. When it does, they receive technical details such as your IP address and browser type:</p>
+<ul>
+<li>Google Fonts, for the text styles.</li>
+<li>Cloudflare (cdnjs), for the icons.</li>
+<li>Unsplash, for some photos.</li>
+</ul>
+<p>We do not control what these companies do with that information. Please see their own privacy policies.</p>
+
+<h2>Server records</h2>
+<p>Our web hosting provider may keep basic technical records, such as IP address, time and page requested, to keep the website secure and running. We do not use them to identify you.</p>
+
+<h2>Consent</h2>
+<p>Because the site sets no cookies of its own, there is no cookie banner. If we add analytics or other tools that use cookies, we will update this page and ask for your consent first.</p>
+
+<h2>Questions</h2>
+<p>Contact us at <span class="todo">[COMPANY EMAIL]</span> or <a href="tel:+256781519693">+256 781 519 693</a>. See also our <a href="privacy.html">Privacy Policy</a>. Last updated: 20 December 2026.</p>
+</div></div></section>
+</main>
+<footer><div class="container"><div class="footer-grid">
+<div><div class="footer-brand">LOGIMAC ADVISORY</div><p>Practical Solutions. Professional Excellence.<br>Insight. Strategy. Growth.</p></div>
+<div><h4>Quick Links</h4><div class="footer-links"><a href="index.html#home">Home</a><a href="index.html#about">About Us</a><a href="index.html#services">Our Services</a><a href="index.html#contact">Contact</a></div></div>
+<div><h4>Our Services</h4><div class="footer-links"><a href="business-advisory.html">Business Advisory</a><a href="legal-advisory.html">Legal Advisory</a><a href="travel-consultancy.html">Travel Consultancy</a><a href="customer-experience.html">Customer Experience</a></div></div>
+</div><div class="footer-bottom"><div class="lx-legal-links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="cookies.html">Cookie Policy</a></div>© 2026 Logimac Advisory. All Rights Reserved. · Each day brings us closer to you.</div></div></footer>
+<script>
+function toggleMenu() {
+  const navLinks = document.getElementById("navlinks");
+  const menuButton = document.getElementById("menuButton");
+  const isOpen = navLinks.classList.toggle("open");
+  menuButton.setAttribute("aria-expanded", String(isOpen));
+}
+</script>
+</body>
+</html>
